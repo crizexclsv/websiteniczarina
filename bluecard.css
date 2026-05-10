@@ -1,0 +1,59 @@
+body {
+    background-color: #ffeef2;
+    font-family: 'Courier New', Courier, monospace;
+    margin: 0;
+}
+
+/* Center ONLY the card */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+#main-card {
+    text-align: center;
+    background: white;
+    padding: 40px;
+    border-radius: 30px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    max-width: 90%;
+}
+
+#display-image {
+    max-width: 200px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    color: #d63384;
+    margin-bottom: 30px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 50px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: transform 0.3s ease, font-size 0.3s ease;
+}
+
+#yes-btn {
+    background-color: #ff85a2;
+    color: white;
+    z-index: 10;
+}
+
+#no-btn {
+    background-color: #f8f9fa;
+    color: #6c757d;
+}

@@ -1,0 +1,7 @@
+[
+    {
+        "key": "f",
+        "command": "workbench.action.debug.start",
+        "when": "debuggersAvailable"
+    }
+]

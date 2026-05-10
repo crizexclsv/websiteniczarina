@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cards</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="redcard.css">
+    <link rel="stylesheet" href="dashboard.css">
+    <link rel="stylesheet" type="text/css" href="redcardmobile.css">
+    <script src="redcard.js" defer></script>
+</head>
+<body>
+    <input type="checkbox" id="menu-toggle">
+
+    <label for="menu-toggle" class="toggle">
+        <span class="top_line"></span>
+        <span class="middle_line"></span>
+        <span class="bottom_line"></span>
+    </label>
+
+    <nav>
+        <div class="slide">
+            <h1>Dashboard</h1>
+            <ul>
+                <li><a href="website.html"><i class="fa-regular fa-house"></i>Home</a></li>
+                <li><a href="Profile.html"><i class="fa-regular fa-user"></i>Profile</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="card" 
+        data-img="ci.gif" 
+        data-title="Dear Czarina" 
+        data-text="Hello ganda!, I just want to say Happy valentine's day!,
+        Pasenysa kana kung lagi akong busy netong mga nakaraang araw. 
+        Sorry kung hindi ako nakakapagupdate sayo, late ang mga replies ko sa chats mo
+        nakakatulog tsaka iba pang dahilan. Sorry talaga, 
+        sa mga oras na hindi ako nakakapagreply sayo, 
+        maraming bagay lang talaga na kailangan kong gawin😞.
+        Pipilitin kong makabawi sayo, sana hayaan mokong patunayan sayo na deserving ako sa pagmamahal mo.
+        Again, Happy Valentine's Day ulit sayo Ganda!💛 ">
+            <img src="ci.gif">
+        </div>
+
+        <div class="card" 
+        data-img="cutiee.gif" 
+        data-back-img="1.jpg" 
+        data-title="Czarina Cutiee Card" 
+        data-text="Cutiee mo!">
+            <img src="cutiee.gif">
+        </div>
+
+        <div class="card" 
+        data-img="lo.gif" 
+        data-back-img="3.jpg" 
+        data-title="Ganda Card" 
+        data-text="Pwede bang pakiss?">
+            <img src="lo.gif">
+        </div>
+
+        <div class="card" 
+        data-img="pg.gif" 
+        data-back-img="2.jpg" 
+        data-title="Burger Cutiee" 
+        data-text="Ganda So Much!">
+            <img src="pg.gif">
+        </div>
+
+        <div class="card" 
+        data-img="wf.gif"
+        data-back-img="4.jpg" 
+        data-title="Crushiee Card" 
+        data-text="Ganda ng crush ko!">
+            <img src="wf.gif">
+        </div>
+    </div>  
+    <div class="modal" id="modal">
+        <div class="modal-card">
+            <div class="modal-inner" id="modalInner">            
+                <div class="modal-front">
+                    <img id="modalImg" src="">
+                </div>
+                <div class="modal-back">
+                    <h3 id="modalTitle"></h3>
+                    <div class="modal-content-middle">
+                        <img id="modalBackImg" src="" style="display: none; width: 100%; border-radius: 10px;">
+                        <div id="videoContainer" style="display: none; width: 100%;">
+                            <video id="modalVideo" controls width="100%" style="border-radius: 10px;">
+                                <source src="" type="video/mp4">
+                            </video>
+                        </div>
+                        <p id="modalText"></p>
+                    </div>
+                    <button id="closeBtn">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
